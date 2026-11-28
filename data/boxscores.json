@@ -1,4 +1,1124 @@
 {
+  "401282145": {
+    "142": {
+      "first_downs": 19.0,
+      "offensive_plays": null,
+      "total_yards": 316.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "8": {
+      "first_downs": 14.0,
+      "offensive_plays": null,
+      "total_yards": 425.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401282146": {
+    "2": {
+      "first_downs": 11.0,
+      "offensive_plays": null,
+      "total_yards": 159.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "333": {
+      "first_downs": 18.0,
+      "offensive_plays": null,
+      "total_yards": 388.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401282147": {
+    "52": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 348.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    },
+    "57": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 357.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    }
+  },
+  "401282148": {
+    "59": {
+      "first_downs": 9.0,
+      "offensive_plays": null,
+      "total_yards": 166.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "61": {
+      "first_downs": 21.0,
+      "offensive_plays": null,
+      "total_yards": 463.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401282149": {
+    "96": {
+      "first_downs": 29.0,
+      "offensive_plays": null,
+      "total_yards": 511.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "97": {
+      "first_downs": 21.0,
+      "offensive_plays": null,
+      "total_yards": 352.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401282150": {
+    "245": {
+      "first_downs": 16.0,
+      "offensive_plays": null,
+      "total_yards": 296.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "99": {
+      "first_downs": 22.0,
+      "offensive_plays": null,
+      "total_yards": 412.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401282152": {
+    "228": {
+      "first_downs": 17.0,
+      "offensive_plays": null,
+      "total_yards": 364.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "2579": {
+      "first_downs": 12.0,
+      "offensive_plays": null,
+      "total_yards": 206.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401282153": {
+    "238": {
+      "first_downs": 18.0,
+      "offensive_plays": null,
+      "total_yards": 321.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "2633": {
+      "first_downs": 25.0,
+      "offensive_plays": null,
+      "total_yards": 441.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401282154": {
+    "333": {
+      "first_downs": 25.0,
+      "offensive_plays": null,
+      "total_yards": 536.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "61": {
+      "first_downs": 30.0,
+      "offensive_plays": null,
+      "total_yards": 449.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401282156": {
+    "2636": {
+      "first_downs": 28.0,
+      "offensive_plays": null,
+      "total_yards": 556.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "98": {
+      "first_downs": 26.0,
+      "offensive_plays": null,
+      "total_yards": 568.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    }
+  },
+  "401282268": {
+    "2429": {
+      "first_downs": 26.0,
+      "offensive_plays": null,
+      "total_yards": 480.0,
+      "turnovers": 4.0,
+      "yards_per_play": null
+    },
+    "295": {
+      "first_downs": 21.0,
+      "offensive_plays": null,
+      "total_yards": 441.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401282269": {
+    "2229": {
+      "first_downs": 14.0,
+      "offensive_plays": null,
+      "total_yards": 391.0,
+      "turnovers": 4.0,
+      "yards_per_play": null
+    },
+    "2572": {
+      "first_downs": 18.0,
+      "offensive_plays": null,
+      "total_yards": 444.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    }
+  },
+  "401282270": {
+    "2226": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 413.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "2393": {
+      "first_downs": 15.0,
+      "offensive_plays": null,
+      "total_yards": 363.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401282271": {
+    "2348": {
+      "first_downs": 26.0,
+      "offensive_plays": null,
+      "total_yards": 427.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    },
+    "242": {
+      "first_downs": 19.0,
+      "offensive_plays": null,
+      "total_yards": 429.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401282272": {
+    "276": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 325.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "98": {
+      "first_downs": 25.0,
+      "offensive_plays": null,
+      "total_yards": 485.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401282273": {
+    "249": {
+      "first_downs": 27.0,
+      "offensive_plays": null,
+      "total_yards": 456.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "2636": {
+      "first_downs": 16.0,
+      "offensive_plays": null,
+      "total_yards": 366.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    }
+  },
+  "401282274": {
+    "2638": {
+      "first_downs": 17.0,
+      "offensive_plays": null,
+      "total_yards": 303.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    },
+    "5": {
+      "first_downs": 18.0,
+      "offensive_plays": null,
+      "total_yards": 328.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401282699": {
+    "152": {
+      "first_downs": 21.0,
+      "offensive_plays": null,
+      "total_yards": 360.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "153": {
+      "first_downs": 22.0,
+      "offensive_plays": null,
+      "total_yards": 444.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401282700": {
+    "103": {
+      "first_downs": 9.0,
+      "offensive_plays": null,
+      "total_yards": 182.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    },
+    "154": {
+      "first_downs": 25.0,
+      "offensive_plays": null,
+      "total_yards": 413.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401282701": {
+    "150": {
+      "first_downs": 15.0,
+      "offensive_plays": null,
+      "total_yards": 219.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "2390": {
+      "first_downs": 33.0,
+      "offensive_plays": null,
+      "total_yards": 530.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401282702": {
+    "183": {
+      "first_downs": 14.0,
+      "offensive_plays": null,
+      "total_yards": 242.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "221": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 333.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401282703": {
+    "258": {
+      "first_downs": 26.0,
+      "offensive_plays": null,
+      "total_yards": 490.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "259": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 464.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401282711": {
+    "24": {
+      "first_downs": 11.0,
+      "offensive_plays": null,
+      "total_yards": 227.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "87": {
+      "first_downs": 27.0,
+      "offensive_plays": null,
+      "total_yards": 509.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401282722": {
+    "356": {
+      "first_downs": 18.0,
+      "offensive_plays": null,
+      "total_yards": 459.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "77": {
+      "first_downs": 14.0,
+      "offensive_plays": null,
+      "total_yards": 241.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401282753": {
+    "2509": {
+      "first_downs": 25.0,
+      "offensive_plays": null,
+      "total_yards": 447.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "84": {
+      "first_downs": 17.0,
+      "offensive_plays": null,
+      "total_yards": 204.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401282761": {
+    "158": {
+      "first_downs": 18.0,
+      "offensive_plays": null,
+      "total_yards": 327.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "2294": {
+      "first_downs": 19.0,
+      "offensive_plays": null,
+      "total_yards": 364.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401282766": {
+    "120": {
+      "first_downs": 27.0,
+      "offensive_plays": null,
+      "total_yards": 575.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "164": {
+      "first_downs": 15.0,
+      "offensive_plays": null,
+      "total_yards": 327.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401282781": {
+    "130": {
+      "first_downs": 24.0,
+      "offensive_plays": null,
+      "total_yards": 487.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "194": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 458.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401282785": {
+    "127": {
+      "first_downs": 21.0,
+      "offensive_plays": null,
+      "total_yards": 451.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "213": {
+      "first_downs": 19.0,
+      "offensive_plays": null,
+      "total_yards": 374.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401282794": {
+    "135": {
+      "first_downs": 16.0,
+      "offensive_plays": null,
+      "total_yards": 274.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "275": {
+      "first_downs": 17.0,
+      "offensive_plays": null,
+      "total_yards": 233.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401286299": {
+    "2335": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 384.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "349": {
+      "first_downs": 21.0,
+      "offensive_plays": null,
+      "total_yards": 322.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401286306": {
+    "113": {
+      "first_downs": 16.0,
+      "offensive_plays": null,
+      "total_yards": 405.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "166": {
+      "first_downs": 30.0,
+      "offensive_plays": null,
+      "total_yards": 623.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401287948": {
+    "239": {
+      "first_downs": 25.0,
+      "offensive_plays": null,
+      "total_yards": 434.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "2641": {
+      "first_downs": 16.0,
+      "offensive_plays": null,
+      "total_yards": 386.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401287949": {
+    "2628": {
+      "first_downs": 18.0,
+      "offensive_plays": null,
+      "total_yards": 348.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "66": {
+      "first_downs": 22.0,
+      "offensive_plays": null,
+      "total_yards": 541.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401287950": {
+    "2305": {
+      "first_downs": 15.0,
+      "offensive_plays": null,
+      "total_yards": 336.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "277": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 436.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401287951": {
+    "197": {
+      "first_downs": 21.0,
+      "offensive_plays": null,
+      "total_yards": 354.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    },
+    "201": {
+      "first_downs": 21.0,
+      "offensive_plays": null,
+      "total_yards": 441.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401287953": {
+    "197": {
+      "first_downs": 26.0,
+      "offensive_plays": null,
+      "total_yards": 333.0,
+      "turnovers": 4.0,
+      "yards_per_play": null
+    },
+    "239": {
+      "first_downs": 15.0,
+      "offensive_plays": null,
+      "total_yards": 242.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401301050": {
+    "2116": {
+      "first_downs": 12.0,
+      "offensive_plays": null,
+      "total_yards": 285.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "58": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 312.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401301051": {
+    "151": {
+      "first_downs": 19.0,
+      "offensive_plays": null,
+      "total_yards": 282.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "2132": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 444.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    }
+  },
+  "401301052": {
+    "248": {
+      "first_downs": 22.0,
+      "offensive_plays": null,
+      "total_yards": 483.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "41": {
+      "first_downs": 16.0,
+      "offensive_plays": null,
+      "total_yards": 238.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401301053": {
+    "235": {
+      "first_downs": 24.0,
+      "offensive_plays": null,
+      "total_yards": 392.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "2655": {
+      "first_downs": 25.0,
+      "offensive_plays": null,
+      "total_yards": 452.0,
+      "turnovers": 4.0,
+      "yards_per_play": null
+    }
+  },
+  "401301054": {
+    "218": {
+      "first_downs": 11.0,
+      "offensive_plays": null,
+      "total_yards": 182.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    },
+    "2426": {
+      "first_downs": 21.0,
+      "offensive_plays": null,
+      "total_yards": 290.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401301055": {
+    "202": {
+      "first_downs": 22.0,
+      "offensive_plays": null,
+      "total_yards": 374.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "2567": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 405.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401301056": {
+    "2426": {
+      "first_downs": 13.0,
+      "offensive_plays": null,
+      "total_yards": 278.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "349": {
+      "first_downs": 11.0,
+      "offensive_plays": null,
+      "total_yards": 232.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401308842": {
+    "193": {
+      "first_downs": 31.0,
+      "offensive_plays": null,
+      "total_yards": 549.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "2309": {
+      "first_downs": 32.0,
+      "offensive_plays": null,
+      "total_yards": 642.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401309597": {
+    "2006": {
+      "first_downs": 13.0,
+      "offensive_plays": null,
+      "total_yards": 365.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "2649": {
+      "first_downs": 31.0,
+      "offensive_plays": null,
+      "total_yards": 582.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401309646": {
+    "2026": {
+      "first_downs": 12.0,
+      "offensive_plays": null,
+      "total_yards": 329.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "290": {
+      "first_downs": 15.0,
+      "offensive_plays": null,
+      "total_yards": 194.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401309647": {
+    "2032": {
+      "first_downs": 25.0,
+      "offensive_plays": null,
+      "total_yards": 471.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "326": {
+      "first_downs": 14.0,
+      "offensive_plays": null,
+      "total_yards": 333.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401309648": {
+    "324": {
+      "first_downs": 25.0,
+      "offensive_plays": null,
+      "total_yards": 491.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    },
+    "6": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 349.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    }
+  },
+  "401309649": {
+    "2247": {
+      "first_downs": 21.0,
+      "offensive_plays": null,
+      "total_yards": 387.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "2653": {
+      "first_downs": 18.0,
+      "offensive_plays": null,
+      "total_yards": 344.0,
+      "turnovers": 4.0,
+      "yards_per_play": null
+    }
+  },
+  "401309650": {
+    "2433": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 325.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "309": {
+      "first_downs": 17.0,
+      "offensive_plays": null,
+      "total_yards": 382.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401309905": {
+    "264": {
+      "first_downs": 11.0,
+      "offensive_plays": null,
+      "total_yards": 200.0,
+      "turnovers": 4.0,
+      "yards_per_play": null
+    },
+    "265": {
+      "first_downs": 26.0,
+      "offensive_plays": null,
+      "total_yards": 454.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401309906": {
+    "254": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 444.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "38": {
+      "first_downs": 9.0,
+      "offensive_plays": null,
+      "total_yards": 148.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401309907": {
+    "25": {
+      "first_downs": 16.0,
+      "offensive_plays": null,
+      "total_yards": 217.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "26": {
+      "first_downs": 26.0,
+      "offensive_plays": null,
+      "total_yards": 446.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401309908": {
+    "204": {
+      "first_downs": 22.0,
+      "offensive_plays": null,
+      "total_yards": 393.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "2483": {
+      "first_downs": 26.0,
+      "offensive_plays": null,
+      "total_yards": 506.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401309909": {
+    "12": {
+      "first_downs": 22.0,
+      "offensive_plays": null,
+      "total_yards": 396.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "9": {
+      "first_downs": 16.0,
+      "offensive_plays": null,
+      "total_yards": 314.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401309910": {
+    "252": {
+      "first_downs": 27.0,
+      "offensive_plays": null,
+      "total_yards": 465.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "30": {
+      "first_downs": 27.0,
+      "offensive_plays": null,
+      "total_yards": 458.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401310676": {
+    "21": {
+      "first_downs": 17.0,
+      "offensive_plays": null,
+      "total_yards": 315.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "328": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 383.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401310752": {
+    "2005": {
+      "first_downs": 26.0,
+      "offensive_plays": null,
+      "total_yards": 511.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "2439": {
+      "first_downs": 12.0,
+      "offensive_plays": null,
+      "total_yards": 214.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401310754": {
+    "2440": {
+      "first_downs": 22.0,
+      "offensive_plays": null,
+      "total_yards": 528.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "36": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 443.0,
+      "turnovers": 5.0,
+      "yards_per_play": null
+    }
+  },
+  "401310755": {
+    "167": {
+      "first_downs": 16.0,
+      "offensive_plays": null,
+      "total_yards": 186.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "328": {
+      "first_downs": 17.0,
+      "offensive_plays": null,
+      "total_yards": 440.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401310756": {
+    "2751": {
+      "first_downs": 17.0,
+      "offensive_plays": null,
+      "total_yards": 305.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "62": {
+      "first_downs": 26.0,
+      "offensive_plays": null,
+      "total_yards": 490.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401331159": {
+    "2483": {
+      "first_downs": 13.0,
+      "offensive_plays": null,
+      "total_yards": 221.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "254": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 361.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401331160": {
+    "2309": {
+      "first_downs": 24.0,
+      "offensive_plays": null,
+      "total_yards": 391.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "2459": {
+      "first_downs": 28.0,
+      "offensive_plays": null,
+      "total_yards": 368.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401331161": {
+    "2026": {
+      "first_downs": 18.0,
+      "offensive_plays": null,
+      "total_yards": 290.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "309": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 398.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401331162": {
+    "2132": {
+      "first_downs": 14.0,
+      "offensive_plays": null,
+      "total_yards": 400.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "248": {
+      "first_downs": 22.0,
+      "offensive_plays": null,
+      "total_yards": 336.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401331163": {
+    "154": {
+      "first_downs": 24.0,
+      "offensive_plays": null,
+      "total_yards": 295.0,
+      "turnovers": 4.0,
+      "yards_per_play": null
+    },
+    "221": {
+      "first_downs": 22.0,
+      "offensive_plays": null,
+      "total_yards": 385.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401331447": {
+    "130": {
+      "first_downs": 21.0,
+      "offensive_plays": null,
+      "total_yards": 461.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "2294": {
+      "first_downs": 15.0,
+      "offensive_plays": null,
+      "total_yards": 279.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401387250": {
+    "25": {
+      "first_downs": 13.0,
+      "offensive_plays": null,
+      "total_yards": 265.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "30": {
+      "first_downs": 25.0,
+      "offensive_plays": null,
+      "total_yards": 409.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401403853": {
+    "238": {
+      "first_downs": 28.0,
+      "offensive_plays": null,
+      "total_yards": 601.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "62": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 358.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
   "401403854": {
     "328": {
       "first_downs": 7.0,
@@ -4447,6 +5567,22 @@
       "yards_per_play": null
     }
   },
+  "401404146": {
+    "328": {
+      "first_downs": 31.0,
+      "offensive_plays": null,
+      "total_yards": 542.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "41": {
+      "first_downs": 21.0,
+      "offensive_plays": null,
+      "total_yards": 364.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    }
+  },
   "401404147": {
     "2115": {
       "first_downs": 14.0,
@@ -4732,6 +5868,38 @@
       "offensive_plays": null,
       "total_yards": 315.0,
       "turnovers": 3.0,
+      "yards_per_play": null
+    }
+  },
+  "401405058": {
+    "2751": {
+      "first_downs": 10.0,
+      "offensive_plays": null,
+      "total_yards": 212.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "356": {
+      "first_downs": 26.0,
+      "offensive_plays": null,
+      "total_yards": 475.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401405059": {
+    "158": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 465.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    },
+    "77": {
+      "first_downs": 25.0,
+      "offensive_plays": null,
+      "total_yards": 528.0,
+      "turnovers": 1.0,
       "yards_per_play": null
     }
   },
@@ -6175,6 +7343,22 @@
       "yards_per_play": null
     }
   },
+  "401409235": {
+    "166": {
+      "first_downs": 16.0,
+      "offensive_plays": null,
+      "total_yards": 303.0,
+      "turnovers": 5.0,
+      "yards_per_play": null
+    },
+    "2440": {
+      "first_downs": 18.0,
+      "offensive_plays": null,
+      "total_yards": 257.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
   "401409237": {
     "166": {
       "first_downs": 19.0,
@@ -6236,6 +7420,38 @@
       "offensive_plays": null,
       "total_yards": 334.0,
       "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401411090": {
+    "2184": {
+      "first_downs": 11.0,
+      "offensive_plays": null,
+      "total_yards": 164.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "52": {
+      "first_downs": 33.0,
+      "offensive_plays": null,
+      "total_yards": 638.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401411091": {
+    "153": {
+      "first_downs": 29.0,
+      "offensive_plays": null,
+      "total_yards": 608.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "50": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 335.0,
+      "turnovers": 2.0,
       "yards_per_play": null
     }
   },
@@ -7532,6 +8748,22 @@
       "offensive_plays": null,
       "total_yards": 549.0,
       "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401413256": {
+    "2439": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 554.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "304": {
+      "first_downs": 13.0,
+      "offensive_plays": null,
+      "total_yards": 241.0,
+      "turnovers": 1.0,
       "yards_per_play": null
     }
   },
@@ -9743,6 +10975,22 @@
       "yards_per_play": null
     }
   },
+  "401416568": {
+    "2006": {
+      "first_downs": 19.0,
+      "offensive_plays": null,
+      "total_yards": 384.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "2598": {
+      "first_downs": 18.0,
+      "offensive_plays": null,
+      "total_yards": 453.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
   "401416569": {
     "197": {
       "first_downs": 28.0,
@@ -11887,6 +13135,54 @@
       "yards_per_play": null
     }
   },
+  "401426530": {
+    "2226": {
+      "first_downs": 26.0,
+      "offensive_plays": null,
+      "total_yards": 482.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "2429": {
+      "first_downs": 11.0,
+      "offensive_plays": null,
+      "total_yards": 279.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401426531": {
+    "249": {
+      "first_downs": 24.0,
+      "offensive_plays": null,
+      "total_yards": 399.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "2638": {
+      "first_downs": 22.0,
+      "offensive_plays": null,
+      "total_yards": 400.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401426532": {
+    "2046": {
+      "first_downs": 19.0,
+      "offensive_plays": null,
+      "total_yards": 319.0,
+      "turnovers": 4.0,
+      "yards_per_play": null
+    },
+    "98": {
+      "first_downs": 19.0,
+      "offensive_plays": null,
+      "total_yards": 383.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
   "401426533": {
     "2229": {
       "first_downs": 27.0,
@@ -13420,6 +14716,22 @@
       "offensive_plays": null,
       "total_yards": 432.0,
       "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401441990": {
+    "2341": {
+      "first_downs": 7.0,
+      "offensive_plays": null,
+      "total_yards": 113.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "2649": {
+      "first_downs": 21.0,
+      "offensive_plays": null,
+      "total_yards": 437.0,
+      "turnovers": 1.0,
       "yards_per_play": null
     }
   },
@@ -57119,6 +58431,54 @@
       "yards_per_play": null
     }
   },
+  "401856756": {
+    "245": {
+      "first_downs": 13.0,
+      "offensive_plays": null,
+      "total_yards": 234.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "251": {
+      "first_downs": 18.0,
+      "offensive_plays": null,
+      "total_yards": 242.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401856759": {
+    "52": {
+      "first_downs": 16.0,
+      "offensive_plays": null,
+      "total_yards": 290.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "57": {
+      "first_downs": 10.0,
+      "offensive_plays": null,
+      "total_yards": 282.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401856761": {
+    "96": {
+      "first_downs": 17.0,
+      "offensive_plays": null,
+      "total_yards": 278.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "97": {
+      "first_downs": 24.0,
+      "offensive_plays": null,
+      "total_yards": 353.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
   "401856762": {
     "145": {
       "first_downs": 24.0,
@@ -58844,6 +60204,22 @@
       "offensive_plays": null,
       "total_yards": 459.0,
       "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401856880": {
+    "254": {
+      "first_downs": 24.0,
+      "offensive_plays": null,
+      "total_yards": 531.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "277": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 444.0,
+      "turnovers": 0.0,
       "yards_per_play": null
     }
   },
@@ -60703,6 +62079,54 @@
       "yards_per_play": null
     }
   },
+  "401858311": {
+    "103": {
+      "first_downs": 10.0,
+      "offensive_plays": null,
+      "total_yards": 134.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "2390": {
+      "first_downs": 27.0,
+      "offensive_plays": null,
+      "total_yards": 533.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401858313": {
+    "152": {
+      "first_downs": 16.0,
+      "offensive_plays": null,
+      "total_yards": 262.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    },
+    "153": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 478.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401858314": {
+    "183": {
+      "first_downs": 19.0,
+      "offensive_plays": null,
+      "total_yards": 357.0,
+      "turnovers": 4.0,
+      "yards_per_play": null
+    },
+    "87": {
+      "first_downs": 25.0,
+      "offensive_plays": null,
+      "total_yards": 520.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
   "401858422": {
     "135": {
       "first_downs": 24.0,
@@ -62543,6 +63967,54 @@
       "yards_per_play": null
     }
   },
+  "401858537": {
+    "356": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 331.0,
+      "turnovers": 4.0,
+      "yards_per_play": null
+    },
+    "77": {
+      "first_downs": 20.0,
+      "offensive_plays": null,
+      "total_yards": 326.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401858540": {
+    "130": {
+      "first_downs": 7.0,
+      "offensive_plays": null,
+      "total_yards": 150.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "194": {
+      "first_downs": 26.0,
+      "offensive_plays": null,
+      "total_yards": 484.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401858544": {
+    "135": {
+      "first_downs": 6.0,
+      "offensive_plays": null,
+      "total_yards": 115.0,
+      "turnovers": 0.0,
+      "yards_per_play": null
+    },
+    "275": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 482.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
   "401859184": {
     "242": {
       "first_downs": 7.0,
@@ -63451,6 +64923,22 @@
       "first_downs": 24.0,
       "offensive_plays": null,
       "total_yards": 485.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401861969": {
+    "2751": {
+      "first_downs": 14.0,
+      "offensive_plays": null,
+      "total_yards": 254.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "41": {
+      "first_downs": 22.0,
+      "offensive_plays": null,
+      "total_yards": 444.0,
       "turnovers": 1.0,
       "yards_per_play": null
     }
@@ -64751,6 +66239,22 @@
       "yards_per_play": null
     }
   },
+  "401862838": {
+    "218": {
+      "first_downs": 26.0,
+      "offensive_plays": null,
+      "total_yards": 397.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "235": {
+      "first_downs": 21.0,
+      "offensive_plays": null,
+      "total_yards": 410.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    }
+  },
   "401862840": {
     "202": {
       "first_downs": 15.0,
@@ -64764,6 +66268,22 @@
       "offensive_plays": null,
       "total_yards": 526.0,
       "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
+  "401862842": {
+    "2426": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 362.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "2429": {
+      "first_downs": 16.0,
+      "offensive_plays": null,
+      "total_yards": 390.0,
+      "turnovers": 0.0,
       "yards_per_play": null
     }
   },
@@ -65644,6 +67164,38 @@
       "offensive_plays": null,
       "total_yards": 116.0,
       "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401864546": {
+    "167": {
+      "first_downs": 18.0,
+      "offensive_plays": null,
+      "total_yards": 430.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "2005": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 398.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    }
+  },
+  "401864549": {
+    "23": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 386.0,
+      "turnovers": 3.0,
+      "yards_per_play": null
+    },
+    "2449": {
+      "first_downs": 14.0,
+      "offensive_plays": null,
+      "total_yards": 409.0,
+      "turnovers": 1.0,
       "yards_per_play": null
     }
   },
@@ -66863,6 +68415,22 @@
       "yards_per_play": null
     }
   },
+  "401866474": {
+    "2050": {
+      "first_downs": 12.0,
+      "offensive_plays": null,
+      "total_yards": 199.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    },
+    "2117": {
+      "first_downs": 22.0,
+      "offensive_plays": null,
+      "total_yards": 385.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
   "401866476": {
     "193": {
       "first_downs": 25.0,
@@ -67359,6 +68927,22 @@
       "yards_per_play": null
     }
   },
+  "401869930": {
+    "2026": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 361.0,
+      "turnovers": 2.0,
+      "yards_per_play": null
+    },
+    "6": {
+      "first_downs": 15.0,
+      "offensive_plays": null,
+      "total_yards": 347.0,
+      "turnovers": 1.0,
+      "yards_per_play": null
+    }
+  },
   "401869931": {
     "2032": {
       "first_downs": 22.0,
@@ -67692,6 +69276,22 @@
       "offensive_plays": null,
       "total_yards": 410.0,
       "turnovers": 0.0,
+      "yards_per_play": null
+    }
+  },
+  "401869954": {
+    "2348": {
+      "first_downs": 17.0,
+      "offensive_plays": null,
+      "total_yards": 291.0,
+      "turnovers": 4.0,
+      "yards_per_play": null
+    },
+    "290": {
+      "first_downs": 23.0,
+      "offensive_plays": null,
+      "total_yards": 426.0,
+      "turnovers": 1.0,
       "yards_per_play": null
     }
   },
