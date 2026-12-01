@@ -6877,56 +6877,56 @@
     "source": "The Odds API"
   },
   "401858318": {
-    "collected_at": "2026-11-30T08:44:51.603654+00:00",
+    "collected_at": "2026-12-01T02:43:58.333905+00:00",
     "commence_time": "2026-12-05T17:00:00Z",
     "line_timing": "OBSERVED",
-    "market_home_margin": 3.0,
-    "market_total": 58.5,
+    "market_home_margin": 3.5,
+    "market_total": 58.0,
     "provider_count": 9,
     "providers": {
       "BetMGM": {
-        "home_spread": -3.0,
-        "last_update": "2026-11-30T08:44:14Z",
+        "home_spread": -3.5,
+        "last_update": "2026-12-01T02:43:23Z",
         "total": 58.5
       },
       "BetOnline.ag": {
-        "home_spread": -3.0,
-        "last_update": "2026-11-30T08:44:13Z",
-        "total": 58.5
+        "home_spread": -3.5,
+        "last_update": "2026-12-01T02:42:58Z",
+        "total": 58.0
       },
       "BetRivers": {
-        "home_spread": -3.5,
-        "last_update": "2026-11-30T08:43:48Z",
-        "total": 58.5
+        "home_spread": -3.0,
+        "last_update": "2026-12-01T02:43:31Z",
+        "total": 57.5
       },
       "BetUS": {
-        "home_spread": -3.0,
-        "last_update": "2026-11-30T08:43:47Z",
-        "total": 58.5
+        "home_spread": -3.5,
+        "last_update": "2026-12-01T02:42:58Z",
+        "total": 58.0
       },
       "Bovada": {
         "home_spread": -3.5,
-        "last_update": "2026-11-30T08:44:46Z",
+        "last_update": "2026-12-01T02:42:10Z",
         "total": 58.5
       },
       "DraftKings": {
-        "home_spread": -3.0,
-        "last_update": "2026-11-30T08:44:42Z",
-        "total": 58.5
+        "home_spread": -3.5,
+        "last_update": "2026-12-01T02:43:38Z",
+        "total": 57.5
       },
       "FanDuel": {
         "home_spread": -3.5,
-        "last_update": "2026-11-30T08:44:42Z",
+        "last_update": "2026-12-01T02:43:51Z",
         "total": 58.5
       },
       "LowVig.ag": {
-        "home_spread": -3.0,
-        "last_update": "2026-11-30T08:43:48Z",
-        "total": 58.5
+        "home_spread": -3.5,
+        "last_update": "2026-12-01T02:42:59Z",
+        "total": 58.0
       },
       "MyBookie.ag": {
-        "home_spread": -3.0,
-        "last_update": "2026-11-30T08:43:47Z",
+        "home_spread": -3.5,
+        "last_update": "2026-12-01T02:42:06Z",
         "total": 58.0
       }
     },
@@ -12667,31 +12667,31 @@
     "source": "The Odds API"
   },
   "401862844": {
-    "collected_at": "2026-11-30T08:44:51.603654+00:00",
+    "collected_at": "2026-12-01T02:43:58.333905+00:00",
     "commence_time": "2026-12-12T20:00:00Z",
     "line_timing": "OBSERVED",
-    "market_home_margin": 1.0,
+    "market_home_margin": 1.25,
     "market_total": 40.5,
     "provider_count": 4,
     "providers": {
       "BetMGM": {
         "home_spread": -1.0,
-        "last_update": "2026-11-30T08:44:14Z",
+        "last_update": "2026-12-01T02:43:23Z",
         "total": 40.5
       },
       "BetRivers": {
-        "home_spread": -1.0,
-        "last_update": "2026-11-30T08:43:48Z",
+        "home_spread": -1.5,
+        "last_update": "2026-12-01T02:43:31Z",
         "total": 40.5
       },
       "DraftKings": {
         "home_spread": -1.5,
-        "last_update": "2026-11-30T08:44:42Z",
+        "last_update": "2026-12-01T02:43:38Z",
         "total": 40.5
       },
       "FanDuel": {
         "home_spread": 1.5,
-        "last_update": "2026-11-30T08:44:42Z",
+        "last_update": "2026-12-01T02:43:51Z",
         "total": 40.5
       }
     },
@@ -14960,7 +14960,7 @@
     "source": "The Odds API"
   },
   "401869533": {
-    "collected_at": "2026-11-30T08:44:51.603654+00:00",
+    "collected_at": "2026-12-01T02:43:58.333905+00:00",
     "commence_time": "2026-12-05T01:00:00Z",
     "line_timing": "OBSERVED",
     "market_home_margin": 2.5,
@@ -14969,105 +14969,105 @@
     "providers": {
       "BetMGM": {
         "home_spread": -2.5,
-        "last_update": "2026-11-30T08:44:14Z",
+        "last_update": "2026-12-01T02:43:23Z",
         "total": 61.5
       },
       "BetOnline.ag": {
         "home_spread": -2.5,
-        "last_update": "2026-11-30T08:44:13Z",
+        "last_update": "2026-12-01T02:42:58Z",
         "total": 61.5
       },
       "BetRivers": {
-        "home_spread": -2.5,
-        "last_update": "2026-11-30T08:43:48Z",
-        "total": 61.5
+        "home_spread": -3.0,
+        "last_update": "2026-12-01T02:43:31Z",
+        "total": 60.5
       },
       "BetUS": {
         "home_spread": -2.5,
-        "last_update": "2026-11-30T08:43:47Z",
+        "last_update": "2026-12-01T02:42:58Z",
         "total": 61.5
       },
       "Bovada": {
         "home_spread": -2.5,
-        "last_update": "2026-11-30T08:44:46Z",
+        "last_update": "2026-12-01T02:42:10Z",
         "total": 61.5
       },
       "DraftKings": {
         "home_spread": -2.5,
-        "last_update": "2026-11-30T08:44:42Z",
+        "last_update": "2026-12-01T02:43:38Z",
         "total": 61.5
       },
       "FanDuel": {
         "home_spread": -2.5,
-        "last_update": "2026-11-30T08:44:42Z",
+        "last_update": "2026-12-01T02:43:51Z",
         "total": 61.5
       },
       "MyBookie.ag": {
         "home_spread": -2.5,
-        "last_update": "2026-11-30T08:43:47Z",
+        "last_update": "2026-12-01T02:42:06Z",
         "total": 61.5
       }
     },
     "source": "The Odds API"
   },
   "401869535": {
-    "collected_at": "2026-11-30T08:44:51.603654+00:00",
-    "commence_time": "2026-12-05T00:00:00Z",
+    "collected_at": "2026-12-01T02:43:58.333905+00:00",
+    "commence_time": "2026-12-04T23:00:00Z",
     "line_timing": "OBSERVED",
     "market_home_margin": 13.5,
-    "market_total": 52.0,
+    "market_total": 51.5,
     "provider_count": 9,
     "providers": {
       "BetMGM": {
-        "home_spread": -13.5,
-        "last_update": "2026-11-30T08:44:14Z",
+        "home_spread": -13.0,
+        "last_update": "2026-12-01T02:43:23Z",
         "total": 51.5
       },
       "BetOnline.ag": {
         "home_spread": -13.5,
-        "last_update": "2026-11-30T08:44:13Z",
+        "last_update": "2026-12-01T02:42:58Z",
         "total": 52.0
       },
       "BetRivers": {
-        "home_spread": -14.0,
-        "last_update": "2026-11-30T08:43:48Z",
-        "total": 52.5
+        "home_spread": -13.5,
+        "last_update": "2026-12-01T02:43:31Z",
+        "total": 51.5
       },
       "BetUS": {
         "home_spread": -13.5,
-        "last_update": "2026-11-30T08:43:47Z",
+        "last_update": "2026-12-01T02:42:58Z",
         "total": 52.0
       },
       "Bovada": {
-        "home_spread": -14.0,
-        "last_update": "2026-11-30T08:44:46Z",
+        "home_spread": -13.0,
+        "last_update": "2026-12-01T02:42:10Z",
         "total": 51.5
       },
       "DraftKings": {
         "home_spread": -13.5,
-        "last_update": "2026-11-30T08:44:42Z",
+        "last_update": "2026-12-01T02:43:38Z",
         "total": 51.5
       },
       "FanDuel": {
-        "home_spread": -13.5,
-        "last_update": "2026-11-30T08:44:42Z",
-        "total": 52.5
+        "home_spread": -12.5,
+        "last_update": "2026-12-01T02:43:51Z",
+        "total": 51.5
       },
       "LowVig.ag": {
         "home_spread": -13.5,
-        "last_update": "2026-11-30T08:43:48Z",
+        "last_update": "2026-12-01T02:42:59Z",
         "total": 52.0
       },
       "MyBookie.ag": {
         "home_spread": -13.5,
-        "last_update": "2026-11-30T08:43:47Z",
-        "total": 52.0
+        "last_update": "2026-12-01T02:42:06Z",
+        "total": 51.5
       }
     },
     "source": "The Odds API"
   },
   "401869536": {
-    "collected_at": "2026-11-30T08:44:51.603654+00:00",
+    "collected_at": "2026-12-01T02:43:58.333905+00:00",
     "commence_time": "2026-12-05T17:00:00Z",
     "line_timing": "OBSERVED",
     "market_home_margin": -7.5,
@@ -15076,110 +15076,110 @@
     "providers": {
       "BetMGM": {
         "home_spread": 7.5,
-        "last_update": "2026-11-30T08:44:14Z",
+        "last_update": "2026-12-01T02:43:23Z",
         "total": 49.5
       },
       "BetOnline.ag": {
         "home_spread": 7.5,
-        "last_update": "2026-11-30T08:44:13Z",
+        "last_update": "2026-12-01T02:42:58Z",
         "total": 49.5
       },
       "BetRivers": {
-        "home_spread": 7.5,
-        "last_update": "2026-11-30T08:43:48Z",
-        "total": 50.5
+        "home_spread": 7.0,
+        "last_update": "2026-12-01T02:43:31Z",
+        "total": 49.5
       },
       "BetUS": {
         "home_spread": 7.5,
-        "last_update": "2026-11-30T08:43:47Z",
+        "last_update": "2026-12-01T02:42:58Z",
         "total": 49.5
       },
       "Bovada": {
-        "home_spread": 8.0,
-        "last_update": "2026-11-30T08:44:46Z",
+        "home_spread": 7.5,
+        "last_update": "2026-12-01T02:42:10Z",
         "total": 49.0
       },
       "DraftKings": {
         "home_spread": 7.5,
-        "last_update": "2026-11-30T08:44:42Z",
+        "last_update": "2026-12-01T02:43:38Z",
         "total": 49.5
       },
       "FanDuel": {
         "home_spread": 7.5,
-        "last_update": "2026-11-30T08:44:42Z",
+        "last_update": "2026-12-01T02:43:51Z",
         "total": 49.5
       },
       "LowVig.ag": {
         "home_spread": 7.5,
-        "last_update": "2026-11-30T08:43:48Z",
+        "last_update": "2026-12-01T02:42:59Z",
         "total": 49.5
       },
       "MyBookie.ag": {
         "home_spread": 7.5,
-        "last_update": "2026-11-30T08:43:47Z",
+        "last_update": "2026-12-01T02:42:06Z",
         "total": 49.5
       }
     },
     "source": "The Odds API"
   },
   "401869542": {
-    "collected_at": "2026-11-30T08:44:51.603654+00:00",
+    "collected_at": "2026-12-01T02:43:58.333905+00:00",
     "commence_time": "2026-12-05T01:00:00Z",
     "line_timing": "OBSERVED",
-    "market_home_margin": 16.0,
+    "market_home_margin": 17.0,
     "market_total": 58.0,
     "provider_count": 9,
     "providers": {
       "BetMGM": {
-        "home_spread": -16.0,
-        "last_update": "2026-11-30T08:44:14Z",
+        "home_spread": -16.5,
+        "last_update": "2026-12-01T02:43:23Z",
         "total": 57.5
       },
       "BetOnline.ag": {
-        "home_spread": -16.0,
-        "last_update": "2026-11-30T08:44:13Z",
+        "home_spread": -17.0,
+        "last_update": "2026-12-01T02:42:58Z",
         "total": 58.0
       },
       "BetRivers": {
-        "home_spread": -16.5,
-        "last_update": "2026-11-30T08:43:48Z",
-        "total": 58.5
+        "home_spread": -17.5,
+        "last_update": "2026-12-01T02:43:31Z",
+        "total": 57.5
       },
       "BetUS": {
-        "home_spread": -16.0,
-        "last_update": "2026-11-30T08:43:47Z",
+        "home_spread": -17.0,
+        "last_update": "2026-12-01T02:42:58Z",
         "total": 58.0
       },
       "Bovada": {
-        "home_spread": -15.5,
-        "last_update": "2026-11-30T08:44:46Z",
+        "home_spread": -17.0,
+        "last_update": "2026-12-01T02:42:10Z",
         "total": 58.0
       },
       "DraftKings": {
         "home_spread": -16.5,
-        "last_update": "2026-11-30T08:44:42Z",
+        "last_update": "2026-12-01T02:43:38Z",
         "total": 57.5
       },
       "FanDuel": {
         "home_spread": -16.5,
-        "last_update": "2026-11-30T08:44:42Z",
+        "last_update": "2026-12-01T02:43:51Z",
         "total": 57.5
       },
       "LowVig.ag": {
-        "home_spread": -16.0,
-        "last_update": "2026-11-30T08:43:48Z",
+        "home_spread": -17.0,
+        "last_update": "2026-12-01T02:42:59Z",
         "total": 58.0
       },
       "MyBookie.ag": {
-        "home_spread": -16.5,
-        "last_update": "2026-11-30T08:43:47Z",
-        "total": 57.5
+        "home_spread": -17.0,
+        "last_update": "2026-12-01T02:42:06Z",
+        "total": 58.0
       }
     },
     "source": "The Odds API"
   },
   "401869545": {
-    "collected_at": "2026-11-30T08:44:51.603654+00:00",
+    "collected_at": "2026-12-01T02:43:58.333905+00:00",
     "commence_time": "2026-12-05T21:00:00Z",
     "line_timing": "OBSERVED",
     "market_home_margin": 9.5,
@@ -15188,47 +15188,47 @@
     "providers": {
       "BetMGM": {
         "home_spread": -9.5,
-        "last_update": "2026-11-30T08:44:14Z",
+        "last_update": "2026-12-01T02:43:23Z",
         "total": 44.5
       },
       "BetOnline.ag": {
         "home_spread": -9.5,
-        "last_update": "2026-11-30T08:44:13Z",
+        "last_update": "2026-12-01T02:42:58Z",
         "total": 44.5
       },
       "BetRivers": {
         "home_spread": -9.5,
-        "last_update": "2026-11-30T08:43:48Z",
+        "last_update": "2026-12-01T02:43:31Z",
         "total": 44.5
       },
       "BetUS": {
         "home_spread": -9.5,
-        "last_update": "2026-11-30T08:43:47Z",
+        "last_update": "2026-12-01T02:42:58Z",
         "total": 44.5
       },
       "Bovada": {
-        "home_spread": -9.5,
-        "last_update": "2026-11-30T08:44:46Z",
+        "home_spread": -10.0,
+        "last_update": "2026-12-01T02:42:10Z",
         "total": 44.5
       },
       "DraftKings": {
         "home_spread": -9.5,
-        "last_update": "2026-11-30T08:44:42Z",
+        "last_update": "2026-12-01T02:43:38Z",
         "total": 44.5
       },
       "FanDuel": {
         "home_spread": -9.5,
-        "last_update": "2026-11-30T08:44:42Z",
+        "last_update": "2026-12-01T02:43:51Z",
         "total": 44.5
       },
       "LowVig.ag": {
         "home_spread": -9.5,
-        "last_update": "2026-11-30T08:43:48Z",
+        "last_update": "2026-12-01T02:42:59Z",
         "total": 44.5
       },
       "MyBookie.ag": {
-        "home_spread": -9.5,
-        "last_update": "2026-11-30T08:43:47Z",
+        "home_spread": -10.0,
+        "last_update": "2026-12-01T02:42:06Z",
         "total": 44.5
       }
     },
