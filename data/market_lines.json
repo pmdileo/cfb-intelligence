@@ -5267,17 +5267,17 @@
     "cfbd_game_id": 401856757,
     "espn_game_id": "401856757",
     "line_timing": "UNVERIFIED",
-    "market_home_margin": 14.0,
-    "market_total": 51.75,
+    "market_home_margin": 12.75,
+    "market_total": 52.5,
     "provider_count": 2,
     "providers": {
       "Bovada": {
-        "home_spread": -14.0,
-        "total": 52.0
+        "home_spread": -13.0,
+        "total": 52.5
       },
       "DraftKings": {
-        "home_spread": -14.0,
-        "total": 51.5
+        "home_spread": -12.5,
+        "total": 52.5
       }
     },
     "season": 2026,
@@ -5368,7 +5368,7 @@
     "espn_game_id": "401856763",
     "line_timing": "UNVERIFIED",
     "market_home_margin": -0.25,
-    "market_total": 41.75,
+    "market_total": 42.25,
     "provider_count": 2,
     "providers": {
       "Bovada": {
@@ -5377,7 +5377,7 @@
       },
       "DraftKings": {
         "home_spread": 1.5,
-        "total": 41.5
+        "total": 42.5
       }
     },
     "season": 2026,
@@ -5823,17 +5823,17 @@
     "cfbd_game_id": 401856874,
     "espn_game_id": "401856874",
     "line_timing": "UNVERIFIED",
-    "market_home_margin": 3.25,
-    "market_total": 56.5,
+    "market_home_margin": 3.5,
+    "market_total": 57.25,
     "provider_count": 2,
     "providers": {
       "Bovada": {
-        "home_spread": -3.0,
-        "total": 56.5
+        "home_spread": -3.5,
+        "total": 57.0
       },
       "DraftKings": {
         "home_spread": -3.5,
-        "total": 56.5
+        "total": 57.5
       }
     },
     "season": 2026,
@@ -6303,16 +6303,16 @@
     "cfbd_game_id": 401858315,
     "espn_game_id": "401858315",
     "line_timing": "UNVERIFIED",
-    "market_home_margin": -9.25,
-    "market_total": 47.5,
+    "market_home_margin": -10.0,
+    "market_total": 47.25,
     "provider_count": 2,
     "providers": {
       "Bovada": {
-        "home_spread": 9.0,
-        "total": 47.5
+        "home_spread": 10.0,
+        "total": 47.0
       },
       "DraftKings": {
-        "home_spread": 9.5,
+        "home_spread": 10.0,
         "total": 47.5
       }
     },
@@ -6904,12 +6904,12 @@
     "espn_game_id": "401858541",
     "line_timing": "UNVERIFIED",
     "market_home_margin": 13.5,
-    "market_total": 51.75,
+    "market_total": 51.25,
     "provider_count": 2,
     "providers": {
       "Bovada": {
         "home_spread": -13.5,
-        "total": 52.0
+        "total": 51.0
       },
       "DraftKings": {
         "home_spread": -13.5,
@@ -6923,7 +6923,7 @@
     "cfbd_game_id": 401858543,
     "espn_game_id": "401858543",
     "line_timing": "UNVERIFIED",
-    "market_home_margin": -4.5,
+    "market_home_margin": -4.25,
     "market_total": 45.5,
     "provider_count": 2,
     "providers": {
@@ -6932,7 +6932,7 @@
         "total": 45.5
       },
       "DraftKings": {
-        "home_spread": 4.5,
+        "home_spread": 4.0,
         "total": 45.5
       }
     },
@@ -7514,6 +7514,46 @@
       "DraftKings": {
         "home_spread": -31.5,
         "total": 56.5
+      }
+    },
+    "season": 2026,
+    "source": "CollegeFootballData historical betting lines"
+  },
+  "401869545": {
+    "cfbd_game_id": 401869545,
+    "espn_game_id": "401869545",
+    "line_timing": "UNVERIFIED",
+    "market_home_margin": 9.0,
+    "market_total": 44.25,
+    "provider_count": 2,
+    "providers": {
+      "Bovada": {
+        "home_spread": -8.5,
+        "total": 44.0
+      },
+      "DraftKings": {
+        "home_spread": -9.5,
+        "total": 44.5
+      }
+    },
+    "season": 2026,
+    "source": "CollegeFootballData historical betting lines"
+  },
+  "401869546": {
+    "cfbd_game_id": 401869546,
+    "espn_game_id": "401869546",
+    "line_timing": "UNVERIFIED",
+    "market_home_margin": 2.5,
+    "market_total": 52.25,
+    "provider_count": 2,
+    "providers": {
+      "Bovada": {
+        "home_spread": -2.5,
+        "total": 52.0
+      },
+      "DraftKings": {
+        "home_spread": -2.5,
+        "total": 52.5
       }
     },
     "season": 2026,
