@@ -7523,17 +7523,17 @@
     "cfbd_game_id": 401869545,
     "espn_game_id": "401869545",
     "line_timing": "UNVERIFIED",
-    "market_home_margin": 7.75,
-    "market_total": 43.75,
+    "market_home_margin": 7.5,
+    "market_total": 44.25,
     "provider_count": 2,
     "providers": {
       "Bovada": {
-        "home_spread": -8.0,
+        "home_spread": -7.5,
         "total": 44.0
       },
       "DraftKings": {
         "home_spread": -7.5,
-        "total": 43.5
+        "total": 44.5
       }
     },
     "season": 2026,
