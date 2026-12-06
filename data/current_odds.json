@@ -12667,41 +12667,56 @@
     "source": "The Odds API"
   },
   "401862844": {
-    "collected_at": "2026-12-06T07:51:40.811802+00:00",
+    "collected_at": "2026-12-06T20:44:44.995243+00:00",
     "commence_time": "2026-12-12T20:00:00Z",
     "line_timing": "OBSERVED",
-    "market_home_margin": 0.5,
-    "market_total": 38.25,
-    "provider_count": 6,
+    "market_home_margin": 1.0,
+    "market_total": 38.0,
+    "provider_count": 9,
     "providers": {
       "BetMGM": {
         "home_spread": -1.0,
-        "last_update": "2026-12-06T07:50:48Z",
-        "total": 38.5
+        "last_update": "2026-12-06T20:44:25Z",
+        "total": 37.5
       },
       "BetOnline.ag": {
-        "home_spread": 0.0,
-        "last_update": "2026-12-06T07:50:49Z",
+        "home_spread": -1.0,
+        "last_update": "2026-12-06T20:44:13Z",
         "total": 38.0
       },
       "BetRivers": {
         "home_spread": -1.0,
-        "last_update": "2026-12-06T07:51:21Z",
-        "total": 39.5
+        "last_update": "2026-12-06T20:44:04Z",
+        "total": 37.5
+      },
+      "BetUS": {
+        "home_spread": -1.0,
+        "last_update": "2026-12-06T20:44:06Z",
+        "total": 38.0
+      },
+      "Bovada": {
+        "home_spread": -1.0,
+        "last_update": "2026-12-06T20:43:29Z",
+        "total": 38.0
       },
       "DraftKings": {
         "home_spread": -1.5,
-        "last_update": "2026-12-06T07:51:22Z",
+        "last_update": "2026-12-06T20:44:22Z",
         "total": 38.5
       },
       "FanDuel": {
         "home_spread": 1.5,
-        "last_update": "2026-12-06T07:51:21Z",
+        "last_update": "2026-12-06T20:44:23Z",
         "total": 37.5
       },
       "LowVig.ag": {
-        "home_spread": 0.0,
-        "last_update": "2026-12-06T07:51:35Z",
+        "home_spread": -1.0,
+        "last_update": "2026-12-06T20:43:52Z",
+        "total": 38.0
+      },
+      "MyBookie.ag": {
+        "home_spread": -1.0,
+        "last_update": "2026-12-06T20:43:01Z",
         "total": 38.0
       }
     },
