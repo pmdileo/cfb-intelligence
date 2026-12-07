@@ -12667,56 +12667,56 @@
     "source": "The Odds API"
   },
   "401862844": {
-    "collected_at": "2026-12-06T20:44:44.995243+00:00",
+    "collected_at": "2026-12-07T08:37:52.748345+00:00",
     "commence_time": "2026-12-12T20:00:00Z",
     "line_timing": "OBSERVED",
     "market_home_margin": 1.0,
-    "market_total": 38.0,
+    "market_total": 37.5,
     "provider_count": 9,
     "providers": {
       "BetMGM": {
         "home_spread": -1.0,
-        "last_update": "2026-12-06T20:44:25Z",
+        "last_update": "2026-12-07T08:36:47Z",
         "total": 37.5
       },
       "BetOnline.ag": {
         "home_spread": -1.0,
-        "last_update": "2026-12-06T20:44:13Z",
-        "total": 38.0
+        "last_update": "2026-12-07T08:36:49Z",
+        "total": 37.5
       },
       "BetRivers": {
         "home_spread": -1.0,
-        "last_update": "2026-12-06T20:44:04Z",
+        "last_update": "2026-12-07T08:36:47Z",
         "total": 37.5
       },
       "BetUS": {
         "home_spread": -1.0,
-        "last_update": "2026-12-06T20:44:06Z",
+        "last_update": "2026-12-07T08:36:47Z",
         "total": 38.0
       },
       "Bovada": {
         "home_spread": -1.0,
-        "last_update": "2026-12-06T20:43:29Z",
+        "last_update": "2026-12-07T08:37:50Z",
         "total": 38.0
       },
       "DraftKings": {
         "home_spread": -1.5,
-        "last_update": "2026-12-06T20:44:22Z",
-        "total": 38.5
+        "last_update": "2026-12-07T08:34:25Z",
+        "total": 37.5
       },
       "FanDuel": {
-        "home_spread": 1.5,
-        "last_update": "2026-12-06T20:44:23Z",
+        "home_spread": -1.5,
+        "last_update": "2026-12-07T08:37:48Z",
         "total": 37.5
       },
       "LowVig.ag": {
         "home_spread": -1.0,
-        "last_update": "2026-12-06T20:43:52Z",
-        "total": 38.0
+        "last_update": "2026-12-07T08:36:50Z",
+        "total": 37.5
       },
       "MyBookie.ag": {
         "home_spread": -1.0,
-        "last_update": "2026-12-06T20:43:01Z",
+        "last_update": "2026-12-07T08:35:49Z",
         "total": 38.0
       }
     },
