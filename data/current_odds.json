@@ -12667,7 +12667,7 @@
     "source": "The Odds API"
   },
   "401862844": {
-    "collected_at": "2026-12-08T11:01:54.275594+00:00",
+    "collected_at": "2026-12-08T23:39:02.723409+00:00",
     "commence_time": "2026-12-12T20:00:00Z",
     "line_timing": "OBSERVED",
     "market_home_margin": -2.0,
@@ -12675,48 +12675,48 @@
     "provider_count": 9,
     "providers": {
       "BetMGM": {
-        "home_spread": 2.0,
-        "last_update": "2026-12-08T11:00:54Z",
+        "home_spread": 1.5,
+        "last_update": "2026-12-08T23:38:00Z",
         "total": 37.5
       },
       "BetOnline.ag": {
-        "home_spread": 2.5,
-        "last_update": "2026-12-08T11:01:05Z",
+        "home_spread": 2.0,
+        "last_update": "2026-12-08T23:38:15Z",
         "total": 37.5
       },
       "BetRivers": {
-        "home_spread": -1.0,
-        "last_update": "2026-12-08T11:01:39Z",
+        "home_spread": 2.0,
+        "last_update": "2026-12-08T23:38:02Z",
         "total": 37.5
       },
       "BetUS": {
-        "home_spread": 2.5,
-        "last_update": "2026-12-08T11:00:54Z",
+        "home_spread": 2.0,
+        "last_update": "2026-12-08T23:38:29Z",
         "total": 37.0
       },
       "Bovada": {
-        "home_spread": 1.5,
-        "last_update": "2026-12-08T11:00:32Z",
+        "home_spread": 2.0,
+        "last_update": "2026-12-08T23:37:42Z",
         "total": 37.5
       },
       "DraftKings": {
-        "home_spread": 1.5,
-        "last_update": "2026-12-08T11:00:28Z",
+        "home_spread": 2.5,
+        "last_update": "2026-12-08T23:36:52Z",
         "total": 37.5
       },
       "FanDuel": {
-        "home_spread": 2.5,
-        "last_update": "2026-12-08T11:01:49Z",
+        "home_spread": 1.5,
+        "last_update": "2026-12-08T23:38:38Z",
         "total": 37.5
       },
       "LowVig.ag": {
-        "home_spread": 2.5,
-        "last_update": "2026-12-08T11:01:07Z",
+        "home_spread": 2.0,
+        "last_update": "2026-12-08T23:38:15Z",
         "total": 37.5
       },
       "MyBookie.ag": {
         "home_spread": 2.0,
-        "last_update": "2026-12-08T11:01:34Z",
+        "last_update": "2026-12-08T23:38:37Z",
         "total": 37.0
       }
     },
