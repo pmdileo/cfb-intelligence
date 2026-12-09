@@ -7524,7 +7524,7 @@
     "espn_game_id": "401869545",
     "line_timing": "UNVERIFIED",
     "market_home_margin": 7.5,
-    "market_total": 44.25,
+    "market_total": 43.75,
     "provider_count": 2,
     "providers": {
       "Bovada": {
@@ -7533,7 +7533,7 @@
       },
       "DraftKings": {
         "home_spread": -7.5,
-        "total": 44.5
+        "total": 43.5
       }
     },
     "season": 2026,
