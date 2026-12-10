@@ -12667,56 +12667,56 @@
     "source": "The Odds API"
   },
   "401862844": {
-    "collected_at": "2026-12-09T11:43:35.793596+00:00",
+    "collected_at": "2026-12-10T03:23:17.174209+00:00",
     "commence_time": "2026-12-12T20:00:00Z",
     "line_timing": "OBSERVED",
     "market_home_margin": -2.5,
-    "market_total": 37.5,
+    "market_total": 37.0,
     "provider_count": 9,
     "providers": {
       "BetMGM": {
         "home_spread": 2.5,
-        "last_update": "2026-12-09T11:43:02Z",
+        "last_update": "2026-12-10T03:22:15Z",
         "total": 37.5
       },
       "BetOnline.ag": {
         "home_spread": 2.5,
-        "last_update": "2026-12-09T11:42:45Z",
-        "total": 37.5
+        "last_update": "2026-12-10T03:22:36Z",
+        "total": 36.5
       },
       "BetRivers": {
-        "home_spread": 2.0,
-        "last_update": "2026-12-09T11:43:22Z",
+        "home_spread": 2.5,
+        "last_update": "2026-12-10T03:22:36Z",
         "total": 37.5
       },
       "BetUS": {
         "home_spread": 2.5,
-        "last_update": "2026-12-09T11:43:02Z",
+        "last_update": "2026-12-10T03:22:15Z",
         "total": 37.0
       },
       "Bovada": {
         "home_spread": 2.5,
-        "last_update": "2026-12-09T11:41:44Z",
+        "last_update": "2026-12-10T03:22:55Z",
         "total": 37.0
       },
       "DraftKings": {
         "home_spread": 2.5,
-        "last_update": "2026-12-09T11:41:47Z",
+        "last_update": "2026-12-10T03:22:25Z",
         "total": 37.5
       },
       "FanDuel": {
         "home_spread": 2.5,
-        "last_update": "2026-12-09T11:43:29Z",
+        "last_update": "2026-12-10T03:22:53Z",
         "total": 37.5
       },
       "LowVig.ag": {
         "home_spread": 2.5,
-        "last_update": "2026-12-09T11:43:02Z",
-        "total": 37.5
+        "last_update": "2026-12-10T03:22:17Z",
+        "total": 36.5
       },
       "MyBookie.ag": {
         "home_spread": 2.5,
-        "last_update": "2026-12-09T11:42:34Z",
+        "last_update": "2026-12-10T03:21:07Z",
         "total": 37.0
       }
     },
