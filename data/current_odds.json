@@ -12667,56 +12667,56 @@
     "source": "The Odds API"
   },
   "401862844": {
-    "collected_at": "2026-12-11T05:59:51.342003+00:00",
+    "collected_at": "2026-12-11T15:26:25.416461+00:00",
     "commence_time": "2026-12-12T20:00:00Z",
     "line_timing": "OBSERVED",
-    "market_home_margin": -3.0,
-    "market_total": 36.5,
+    "market_home_margin": -2.5,
+    "market_total": 37.0,
     "provider_count": 9,
     "providers": {
       "BetMGM": {
         "home_spread": 3.0,
-        "last_update": "2026-12-11T05:57:43Z",
-        "total": 36.5
+        "last_update": "2026-12-11T15:26:02Z",
+        "total": 37.5
       },
       "BetOnline.ag": {
-        "home_spread": 3.0,
-        "last_update": "2026-12-11T05:59:19Z",
+        "home_spread": 2.5,
+        "last_update": "2026-12-11T15:25:24Z",
         "total": 36.5
       },
       "BetRivers": {
         "home_spread": 3.0,
-        "last_update": "2026-12-11T05:59:21Z",
+        "last_update": "2026-12-11T15:26:16Z",
         "total": 37.5
       },
       "BetUS": {
         "home_spread": 3.0,
-        "last_update": "2026-12-11T05:59:19Z",
+        "last_update": "2026-12-11T15:25:42Z",
         "total": 37.0
       },
       "Bovada": {
         "home_spread": 3.0,
-        "last_update": "2026-12-11T05:58:44Z",
+        "last_update": "2026-12-11T15:24:55Z",
         "total": 37.0
       },
       "DraftKings": {
-        "home_spread": 3.0,
-        "last_update": "2026-12-11T05:58:57Z",
-        "total": 36.5
+        "home_spread": 2.5,
+        "last_update": "2026-12-11T15:25:33Z",
+        "total": 37.5
       },
       "FanDuel": {
         "home_spread": 2.5,
-        "last_update": "2026-12-11T05:59:39Z",
+        "last_update": "2026-12-11T15:20:37Z",
         "total": 36.5
       },
       "LowVig.ag": {
-        "home_spread": 3.0,
-        "last_update": "2026-12-11T05:59:27Z",
+        "home_spread": 2.5,
+        "last_update": "2026-12-11T15:26:02Z",
         "total": 36.5
       },
       "MyBookie.ag": {
         "home_spread": 2.5,
-        "last_update": "2026-12-11T05:58:50Z",
+        "last_update": "2026-12-11T15:24:33Z",
         "total": 37.0
       }
     },
